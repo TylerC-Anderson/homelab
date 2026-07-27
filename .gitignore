@@ -1,0 +1,17 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+
+# Ansible
+*.retry
+
+# Secrets / local config
+.env
+secrets/
+*.pem
+*.key
+
+# OS
+.DS_Store
